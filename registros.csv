@@ -1,49 +1,94 @@
-A Natureza Da Mordida - Carla Madeira - 2018 - Ficção
-Tudo É Rio - Carla Madeira - 2014 - Ficção
-Véspera - Carla Madeira - 2021 - Ficção
-A Cabeça Do Santo - Socorro Acioli - 2014 - Romance
-Oração Para Desaparecer - Socorro Acioli - 2023 - Realismo Mágico
-O Peso Do Pássaro Morto - Aline Bei - 2017 - Ficção
-Pequena Coreografia Do Adeus - Aline Bei - 2021 - Romance
-Os Sete Maridos De Evelyn Hugo - Taylor Jenkins Reid - 2017 - Romance
-Orgulho E Preconceito - Jane Austen - 1813 - Romance
-Razão E Sensibilidade - Jane Austen - 1811 - Romance
-Jane Eyre - Charlotte Brontë - 1847 - Romance
-Frankenstein - Mary Shelley - 1818 - Ficção Científica
-O Conto Da Aia - Margaret Atwood - 1985 - Distopia
-A Cor Púrpura - Alice Walker - 1982 - Ficção
-Hibisco Roxo - Chimamanda Ngozi Adichie - 2003 - Ficção
-Meio Sol Amarelo - Chimamanda Ngozi Adichie - 2006 - Ficção
-Americana - Chimamanda Ngozi Adichie - 2013 - Ficção
-Pequenas Grandes Mentiras - Liane Moriarty - 2014 - Ficção
-As Coisas Que Perdemos No Fogo - Mariana Enriquez - 2016 - Terror
-Nossa Parte De Noite - Mariana Enriquez - 2019 - Terror
-A Casa Dos Espíritos - Isabel Allende - 1982 - Ficção
-Eva Luna - Isabel Allende - 1987 - Ficção
-Persépolis - Marjane Satrapi - 2000 - Graphic Novel
-A Vegetariana - Han Kang - 2007 - Ficção
-Ponciá Vicêncio - Conceição Evaristo - 2003 - Ficção
-Olhos D’Água - Conceição Evaristo - 2014 - Contos
-Quarto De Despejo - Carolina Maria De Jesus - 1960 - Diário
-Um Defeito De Cor - Ana Maria Gonçalves - 2006 - Ficção
-A Hora Da Estrela - Clarice Lispector - 1977 - Ficção
-Perto Do Coração Selvagem - Clarice Lispector - 1943 - Ficção
-O Lustre - Clarice Lispector - 1946 - Ficção
-Um Sopro De Vida - Clarice Lispector - 1978 - Ficção
-Água Viva - Clarice Lispector - 1973 - Ficção
-Beloved - Toni Morrison - 1987 - Ficção
-Jazz - Toni Morrison - 1992 - Ficção
-O Príncipe Cruel - Holly Black - 2018 - Fantasia
-A Bruxa Não Vai Para A Fogueira Neste Livro - Amanda Lovelace - 2018 - Poesia
-Outros Jeitos De Usar A Boca - Rupi Kaur - 2014 - Poesia
-Coisas Óbvias Sobre O Amor - Clara Savelli - 2020 - Romance
-A Depressão De Uma Borboleta Azul - Shana Gamber - 2021 - Romance
-Corte De Espinhos E Rosas - Sarah J. Maas - 2015 - Fantasia
-A Redoma De Vidro - Sylvia Plath - 1963 - Ficção
-Os Testamentos - Margaret Atwood - 2019 - Distopia
-As Brumas De Avalon - Marion Zimmer Bradley - 1983 - Fantasia
-A Vida Invisível De Addie Larue - V. E. Schwab - 2020 - Fantasia
-O Povo Do Ar - Holly Black - 2018 - Fantasia
-Trono de Vidro - Sarah J. Maas - 2012 - Fantasia
-Mulheres Que Correm Com Os Lobos - Clarissa Pinkola Estés - 1992 - Psicologia
-O Lírio E O Cálice - Aline Bei - 2021 - Ficção
+titulo,autor,ano,genero
+Pequena Coreografia Do Adeus,Aline Bei,2021,Romance
+Os Sete Maridos De Evelyn Hugo,Taylor Jenkins Reid,2017,Romance
+Orgulho E Preconceito,Jane Austen,1813,Romance
+Razão E Sensibilidade,Jane Austen,1811,Romance
+Jane Eyre,Charlotte Brontë,1847,Romance
+Frankenstein,Mary Shelley,1818,Ficção Científica
+O Conto Da Aia,Margaret Atwood,1985,Distopia
+A Cor Púrpura,Alice Walker,1982,Ficção
+Hibisco Roxo,Chimamanda Ngozi Adichie,2003,Ficção
+Meio Sol Amarelo,Chimamanda Ngozi Adichie,2006,Ficção
+Americana,Chimamanda Ngozi Adichie,2013,Ficção
+Pequenas Grandes Mentiras,Liane Moriarty,2014,Ficção
+As Coisas Que Perdemos No Fogo,Mariana Enriquez,2016,Terror
+Nossa Parte De Noite,Mariana Enriquez,2019,Terror
+A Casa Dos Espíritos,Isabel Allende,1982,Ficção
+Eva Luna,Isabel Allende,1987,Ficção
+Persépolis,Marjane Satrapi,2000,Graphic Novel
+A Vegetariana,Han Kang,2007,Ficção
+Ponciá Vicêncio,Conceição Evaristo,2003,Ficção
+Olhos D’Água,Conceição Evaristo,2014,Contos
+Quarto De Despejo,Carolina Maria De Jesus,1960,Diário
+Um Defeito De Cor,Ana Maria Gonçalves,2006,Ficção
+A Hora Da Estrela,Clarice Lispector,1977,Ficção
+Perto Do Coração Selvagem,Clarice Lispector,1943,Ficção
+O Lustre,Clarice Lispector,1946,Ficção
+Um Sopro De Vida,Clarice Lispector,1978,Ficção
+Água Viva,Clarice Lispector,1973,Ficção
+Beloved,Toni Morrison,1987,Ficção
+Jazz,Toni Morrison,1992,Ficção
+O Príncipe Cruel,Holly Black,2018,Fantasia
+A Bruxa Não Vai Para A Fogueira Neste Livro,Amanda Lovelace,2018,Poesia
+Outros Jeitos De Usar A Boca,Rupi Kaur,2014,Poesia
+Coisas Óbvias Sobre O Amor,Clara Savelli,2020,Romance
+A Depressão De Uma Borboleta Azul,Shana Gamber,2021,Romance
+Corte De Espinhos E Rosas,Sarah J. Maas,2015,Fantasia
+A Redoma De Vidro,Sylvia Plath,1963,Ficção
+Os Testamentos,Margaret Atwood,2019,Distopia
+As Brumas De Avalon,Marion Zimmer Bradley,1983,Fantasia
+A Vida Invisível De Addie Larue,V. E. Schwab,2020,Fantasia
+O Povo Do Ar,Holly Black,2018,Fantasia
+Trono de Vidro,Sarah J. Maas,2012,Fantasia
+Mulheres Que Correm Com Os Lobos,Clarissa Pinkola Estés,1992,Psicologia
+O Lírio E O Cálice,Aline Bei,2021,Ficção
+A Cabeça Do Santo - Alice Walker | 1943 - Fantasia
+As Coisas Que Perdemos No Fogo - Carla Madeira | 2014 - Realismo Mágico
+Beloved - Toni Morrison | 2014 - Fantasia
+Tudo É Rio - Amanda Lovelace | 2006 - Ficção
+Perto Do Coração Selvagem - Taylor Jenkins Reid | 2014 - Ficção
+O Povo Do Ar - Shana Gamber | 2014 - Terror
+Tudo É Rio - Chimamanda Ngozi Adichie | 2021 - Ficção
+Frankenstein - Aline Bei | 2021 - Fantasia
+Trono de Vidro - Taylor Jenkins Reid | 2006 - Distopia
+Os Sete Maridos De Evelyn Hugo - Mariana Enriquez | 2006 - Psicologia
+Beloved - Han Kang | 2014 - Distopia
+Jazz - Toni Morrison | 1963 - Ficção
+Razão E Sensibilidade - Conceição Evaristo | 2021 - Fantasia
+Tudo É Rio - Carla Madeira | 2020 - Fantasia
+Jazz - Toni Morrison | 1973 - Romance
+Nossa Parte De Noite - Clara Savelli | 1963 - Ficção
+O Povo Do Ar - Aline Bei | 2021 - Psicologia
+O Conto Da Aia - Carla Madeira | 1847 - Ficção
+Persépolis - Aline Bei | 1818 - Poesia
+Hibisco Roxo - Carla Madeira | 2019 - Romance
+Meio Sol Amarelo - Chimamanda Ngozi Adichie | 2003 - Ficção
+Hibisco Roxo - Isabel Allende | 1982 - Realismo Mágico
+Americana - Sarah J. Maas | 2003 - Ficção
+Corte De Espinhos E Rosas - Margaret Atwood | 2023 - Ficção
+A Natureza Da Mordida - Marjane Satrapi | 1973 - Ficção
+Coisas Óbvias Sobre O Amor - Aline Bei | 2021 - Poesia
+Pequenas Grandes Mentiras - Ana Maria Gonçalves | 2006 - Ficção
+O Conto Da Aia - Marion Zimmer Bradley | 1992 - Romance
+Os Sete Maridos De Evelyn Hugo - Shana Gamber | 2007 - Fantasia
+Oração Para Desaparecer - Ana Maria Gonçalves | 1982 - Ficção Científica
+Nossa Parte De Noite - Mariana Enriquez | 2006 - Fantasia
+O Povo Do Ar - Carla Madeira | 1963 - Fantasia
+Pequenas Grandes Mentiras - Sarah J. Maas | 1811 - Psicologia
+Persépolis - Carla Madeira | 1983 - Ficção
+Americana - V. E. Schwab | 2021 - Ficção
+Frankenstein - Isabel Allende | 2000 - Romance
+Corte De Espinhos E Rosas - Jane Austen | 2014 - Ficção
+O Lírio E O Cálice - Chimamanda Ngozi Adichie | 2021 - Ficção
+A Cor Púrpura - Clara Savelli | 1978 - Romance
+Meio Sol Amarelo - Mariana Enriquez | 2014 - Poesia
+O Príncipe Cruel - Marion Zimmer Bradley | 2019 - Fantasia
+A Natureza Da Mordida - Ana Maria Gonçalves | 2013 - Poesia
+O Príncipe Cruel - Mariana Enriquez | 2018 - Realismo Mágico
+Pequena Coreografia Do Adeus - Holly Black | 2014 - Ficção
+A Cabeça Do Santo - Han Kang | 1963 - Ficção
+Mulheres Que Correm Com Os Lobos - Chimamanda Ngozi Adichie | 2013 - Romance
+Os Sete Maridos De Evelyn Hugo - Holly Black | 2014 - Romance
+Oração Para Desaparecer - Isabel Allende | 2003 - Romance
+O Povo Do Ar - Taylor Jenkins Reid | 2023 - Distopia
+Ponciá Vicêncio - Clarice Lispector | 1960 - Ficção
