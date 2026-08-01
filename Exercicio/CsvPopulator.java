@@ -24,7 +24,7 @@ private static final String[] titulo = {
     "A Depressão De Uma Borboleta Azul", "Corte De Espinhos E Rosas",
     "A Redoma De Vidro", "Os Testamentos", "As Brumas De Avalon",
     "A Vida Invisível De Addie Larue", "O Povo Do Ar",
-    "Comer, Rezar, Amar", "Mulheres Que Correm Com Os Lobos",
+    "Trono de Vidro", "Mulheres Que Correm Com Os Lobos",
     "O Lírio E O Cálice"
 };
 
@@ -44,7 +44,7 @@ private static final String[] autor = {
     "Amanda Lovelace", "Rupi Kaur", "Clara Savelli",
     "Shana Gamber", "Sarah J. Maas", "Sylvia Plath",
     "Margaret Atwood", "Marion Zimmer Bradley",
-    "V. E. Schwab", "Holly Black", "Elizabeth Gilbert",
+    "V. E. Schwab", "Holly Black", "Sarah J. Maas",
     "Clarissa Pinkola Estés", "Aline Bei"
 };
 
@@ -55,7 +55,7 @@ private static final String[] data = {
     "2013", "2014", "2016", "2019", "1982", "1987", "2000", "2007",
     "2003", "2014", "1960", "2006", "1977", "1943", "1946", "1978",
     "1973", "1987", "1992", "2018", "2018", "2014", "2020", "2021",
-    "2015", "1963", "2019", "1983", "2020", "2018", "2006", "1992",
+    "2015", "1963", "2019", "1983", "2020", "2018", "2012", "1992",
     "2021"
 };
 
@@ -69,7 +69,7 @@ private static final String[] genero = {
     "Ficção", "Ficção", "Ficção", "Ficção", "Ficção", "Ficção",
     "Ficção", "Fantasia", "Poesia", "Poesia", "Romance", "Romance",
     "Fantasia", "Ficção", "Distopia", "Fantasia", "Fantasia", "Fantasia",
-    "Memórias", "Psicologia", "Ficção"
+    "Fantasia", "Psicologia", "Ficção"
 };
 
     public static void popularArquivoCsv() {
